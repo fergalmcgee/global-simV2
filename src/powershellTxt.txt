@@ -1,0 +1,24 @@
+$uri = "http://localhost:8080/api/rooms/demo/setup"
+$hdr = @{ "x-admin-code" = "admin"; "Content-Type" = "application/json" }
+$body = @'
+{
+  "title": "Global Perspectives",
+  "adminPassword": "1967",
+  "countries": [
+    { "name": "USA", "funds": 10000000, "pin": "USA22" },
+    { "name": "China", "funds": 8000000, "pin": "CNY99" },
+    { "name": "India", "funds": 9500000, "pin": "INR66" },
+    { "name": "Germany", "funds": 8000000, "pin": "EUR77" },
+    { "name": "Brazil", "funds": 7000000, "pin": "BRL55" },
+    { "name": "Canada", "funds": 7300000, "pin": "CAD88" },
+    { "name": "Japan", "funds": 9100000, "pin": "JPY44" },
+    { "name": "Australia", "funds": 6900000, "pin": "AUD33" },
+    { "name": "United Kingdom", "funds": 8500000, "pin": "GBP21" },
+    { "name": "France", "funds": 7200000, "pin": "EUR38" },
+    { "name": "Russia", "funds": 6000000, "pin": "RUB70" },
+    { "name": "South Africa", "funds": 6200000, "pin": "ZAR15" }
+  ],
+  "rules": { "baseUnit": 10000, "k": 8, "maxInfluence": 100, "decayPctPerTick": 2, "creditAidToRecipient": true }
+}
+'@
+Invoke-RestMethod -Method POST -Uri $uri -Headers $hdr -Body $body | Out-Null

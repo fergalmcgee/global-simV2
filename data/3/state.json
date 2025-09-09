@@ -1,0 +1,189 @@
+{
+  "title": "Global Perspectives",
+  "countries": [
+    {
+      "id": "1173b0416e2bd3c24f46448e",
+      "name": "China",
+      "wealth": 95,
+      "influence": 94,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "87b7554766fe8b03b66becd6",
+      "pinSalt": "5cb81db0fa43998de82f13c75057aa47",
+      "pinHash": "626c1768be92de33b9fd052f769ef92ddf30ba9286d1614a1e3f7bda9a4a31d0"
+    },
+    {
+      "id": "583290304fcc221bd55e81fb",
+      "name": "USA",
+      "wealth": 80,
+      "influence": 95,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "a1f145158f1c587486bf0c8f",
+      "pinSalt": "c088f69f2ed086f87e4ad889a97b2d97",
+      "pinHash": "ad71d794917ee330dcd81fb64f6c2fee41b107a863d32f092835df5f23698be4"
+    },
+    {
+      "id": "c3ea2e5ed70d54eff9525a50",
+      "name": "UK",
+      "wealth": 75,
+      "influence": 80,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "d40ebb78c481401c3d9d90da",
+      "pinSalt": "55e74f91e00a90ca8b519b3c9af94692",
+      "pinHash": "8c3f40c0b994a8ff20f7b443a6d7e80b1ce5ff6c8782bee670074b441c7ae034"
+    },
+    {
+      "id": "dbe0d03c0ca5f81c21151953",
+      "name": "Russia",
+      "wealth": 85,
+      "influence": 70,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "f09844fa2c9f1e00935c1314",
+      "pinSalt": "fdaf10097e5a47a7dbc31e6165c16e4a",
+      "pinHash": "a7311dd89457996df815f1c47806bd07270a94880599c5d2d9b7485b8145cce6"
+    },
+    {
+      "id": "286ecb77eff05cb077420009",
+      "name": "Philippines",
+      "wealth": 30,
+      "influence": 30,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "66dbc6faacb18ab133c96cf9",
+      "pinSalt": "df194426c4940851baffe7a21806c641",
+      "pinHash": "1d076ae771470fb732dc47fb6acd6a768b5b5c62e2c7a2caad20645b3a1bcc0c"
+    },
+    {
+      "id": "6d7041d1659006774a344069",
+      "name": "Germany",
+      "wealth": 85,
+      "influence": 80,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "bcc0a2d6083936a5b1a6521f",
+      "pinSalt": "18806be17f25491030e5be18b97488da",
+      "pinHash": "32aeca6cd49fe0d3a0ad86617196771ba37272e9ab7c78c0ac519b78953fb39e"
+    },
+    {
+      "id": "5d75e64c52f0fc72fcde3e9e",
+      "name": "Brazil",
+      "wealth": 75,
+      "influence": 70,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "9fc8254962507c5b2d54b6c9",
+      "pinSalt": "9eb3198023f3f6cd388cc5dc4cf627c8",
+      "pinHash": "a6c81654091fdef3b762958e2af87870eb15547fbfea5baf5da2e0c409e99e53"
+    },
+    {
+      "id": "ed73e6aa0d34856cb339103f",
+      "name": "Australia",
+      "wealth": 70,
+      "influence": 65,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "0c3cec625cead44ce061e4e4",
+      "pinSalt": "9a59aa8f7110931ca4939e6bedf558d3",
+      "pinHash": "728d36d7f7da8e615716af006c48ec288d2b308844eafbedb8e2ac1b6b24a8aa"
+    },
+    {
+      "id": "d659f4b64cdbe70ddc4fe2e5",
+      "name": "Sudan",
+      "wealth": 10,
+      "influence": 25,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "84864a22db23ee7105a54ecd",
+      "pinSalt": "8b1a500996d3cd07257a10e8586114b6",
+      "pinHash": "2d689c03f245f0fff202028601c707d49fce6ee544ee6eaa54aeb79e1e0e74cd"
+    },
+    {
+      "id": "df4ff657a3bb4964ec3a4b95",
+      "name": "Saudi Arabia",
+      "wealth": 75,
+      "influence": 65,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "0fce7fdcc0edac137fa957fb",
+      "pinSalt": "cfbed737da58c7b54a0fda2bb56d45a7",
+      "pinHash": "1d2f9f133a3da1dad476d3815799b8af6c8d8d08670d787ee14f7abc1ed7fba2"
+    },
+    {
+      "id": "b2bdb3089472f311c46091e3",
+      "name": "Venezuela",
+      "wealth": 25,
+      "influence": 30,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "2bfa3e5ea74410c102db48fc",
+      "pinSalt": "e615af94010235e19f0619b7bd4d59ec",
+      "pinHash": "e73c98334d78a2d4bba2f7c11962e9e91d297d4cd51ad2677efb7c0375f32f3a"
+    },
+    {
+      "id": "2b3ffe037aa5f8d4b47719c7",
+      "name": "India",
+      "wealth": 80,
+      "influence": 65,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "5c9f1f05266405cf7aa07145",
+      "pinSalt": "3410bde61a6e118fbe74117b377c9ab7",
+      "pinHash": "8ffe8733b5e68320b9fd8e220d8a0c064f0e164a0e4508e4822ac0d0c0e96954"
+    },
+    {
+      "id": "41606cafeeb765425adeba3a",
+      "name": "South Africa",
+      "wealth": 65,
+      "influence": 55,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "6f18878cc73525a55f16d187",
+      "pinSalt": "e150137d60edb7bdbd0c0712e5081fa8",
+      "pinHash": "e0c61bd415d4c58d2db88bf431c7634fcaba987f06b8b8324366733c30136fef"
+    },
+    {
+      "id": "7a453c3b36c8425f3cd1943c",
+      "name": "Panama",
+      "wealth": 55,
+      "influence": 50,
+      "hideWealth": true,
+      "hideInfluence": true,
+      "token": "390ff3635589a2e062f4f6dd",
+      "pinSalt": "7c0529dd573038c3ed16d45d482739ba",
+      "pinHash": "72b04287bf77492007900d9200277f83dd63a09cd84f4d9700ca7ce83856dafe"
+    }
+  ],
+  "admin": {
+    "salt": "6787ac1fd940a2db80004ca41fe7adfb",
+    "hash": "06027187edf0c823fd3307063c75f7647b0b5fa70d110b5a906b3dc1fd622784"
+  },
+  "log": [
+    {
+      "id": "1e8345e19db2022bc299faee",
+      "t": 1757392686850,
+      "type": "transferWealth",
+      "fromId": "583290304fcc221bd55e81fb",
+      "toId": "c3ea2e5ed70d54eff9525a50",
+      "amount": 5
+    },
+    {
+      "id": "5626d375500411c20525c0fa",
+      "t": 1757392597031,
+      "type": "transferWealth",
+      "fromId": "583290304fcc221bd55e81fb",
+      "toId": "dbe0d03c0ca5f81c21151953",
+      "amount": 5
+    },
+    {
+      "id": "6dbc090ce966664432cf6617",
+      "t": 1757392585613,
+      "type": "transferWealth",
+      "fromId": "583290304fcc221bd55e81fb",
+      "toId": "dbe0d03c0ca5f81c21151953",
+      "amount": 5
+    }
+  ]
+}

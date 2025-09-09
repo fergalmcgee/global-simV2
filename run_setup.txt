@@ -1,0 +1,47 @@
+# 1) Set the first admin password for that room (optionally seed countries)
+
+HOST=192.168.71.40:8080   
+ROOM=3                    
+PASSWORD=1967            
+
+curl -s -X POST "http://$HOST/api/rooms/$ROOM/setup" \
+  -H 'Content-Type: application/json' \
+  -H 'x-admin-code: admin' \
+  -d "{\"adminPassword\":\"$PASSWORD\"}"
+
+
+
+HOST=192.168.71.40:8080
+ROOM=2
+PASSWORD=1967
+
+TOKEN=$(curl -s -X POST "http://$HOST/api/rooms/$ROOM/admin/login" \
+  -H 'Content-Type: application/json' \
+  -d "{\"password\":\"$PASSWORD\"}" \
+  | node -pe "JSON.parse(fs.readFileSync(0)).token")
+
+echo "TOKEN=$TOKEN"
+
+curl -s -X POST "http://$HOST/api/rooms/$ROOM/setup" \
+  -H 'Content-Type: application/json' \
+  -H "x-admin-token: $TOKEN" \
+  -d '{
+    "title":"Global Perspectives",
+    "adminPassword":"1967",
+    "countries":[
+      { "name":"China",         "influence":90, "wealth":95, "pin":"2222" },
+      { "name":"USA",           "influence":95, "wealth":95, "pin":"1111" },
+      { "name":"UK",            "influence":80, "wealth":70, "pin":"3333" },
+      { "name":"Russia",        "influence":70, "wealth":75, "pin":"4444" },
+      { "name":"Philippines",   "influence":30, "wealth":30, "pin":"5555" },
+      { "name":"Germany",       "influence":80, "wealth":85, "pin":"6666" },
+      { "name":"Brazil",        "influence":70, "wealth":75, "pin":"7777" },
+      { "name":"Australia",     "influence":65, "wealth":70, "pin":"8888" },
+      { "name":"Sudan",         "influence":25, "wealth":10, "pin":"9999" },
+      { "name":"Saudi Arabia",  "influence":65, "wealth":75, "pin":"1212" },
+      { "name":"Venezuela",     "influence":30, "wealth":25, "pin":"1313" },
+      { "name":"India",         "influence":65, "wealth":80, "pin":"1414" },
+      { "name":"South Africa",  "influence":55, "wealth":65, "pin":"1515" },
+      { "name":"Panama",        "influence":50, "wealth":55, "pin":"1616" }
+    ]
+  }'
